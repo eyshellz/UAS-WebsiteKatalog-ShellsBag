@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shell’sBag | Home</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!-- CSS Eksternal -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        body {
+            color: #545454;
+        }
+
+        .navbar {
+            position: relative;
+            background: linear-gradient(180deg,#ebabf6, #fdf1ff, #b9fdf1);
+        }
+
+        .brand-text {
+            color: #cf39aa;
+        }
+
+        .banner {
+            height: 80vh;
+            background-image: url('assets/image/bg.jpg');
+            background-size: cover;
+            background-position: center 100%;
+        }
+
+        .banner-content {
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+        
+        .about-mini {
+            background: linear-gradient(180deg, #fdf1ff, #ffffff);
+        }
+
+        .about-box {
+            background: #fff;
+            padding: 50px 40px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        .about-tag {
+            display: inline-block;
+            font-size: 12px;
+            letter-spacing: 2px;
+            font-weight: 700;
+            color: #fc81d7ec;
+            margin-bottom: 10px;
+        }
+
+        .about-text {
+            max-width: 750px;
+            margin: 0 auto 20px;
+            line-height: 1.7;
+            text-align: justify;
+        }
+        
+        .product-card img {
+            height: 220px;
+            object-fit: cover;
+        }
+
+       .product-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .product-card {
+            transition: all 0.4s ease;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+
+        .btn-about {
+            border: 2px solid #f5b0fc;
+            color: #545454;
+            border-radius: 10px;
+            padding: 6px 18px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            background-color: transparent;
+        }
+
+        .btn-about:hover {
+            background-color: #f5b0fc;
+            color: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(14, 206, 240, 0.3);
+        }
+
+        .btn-order {
+            color: #fff;
+            background: linear-gradient(135deg, #ebabf6, #b9fdf1);
+            border: none;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .btn-order:hover {
+            background: linear-gradient(135deg, #b9fdf1, #ebabf6);
+            color: #333;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-light sticky-top">
+    <div class="container-fluid">
+
+        <a class="navbar-brand d-flex align-items-center">
+            <img src="assets/image/Logo Shell'sBag1.jpg" width="60" class="img-fluid rounded">
+            <span class="ms-2 fw-bold brand-text">Shell'sBag</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav navbar-center gap-4">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="product.html">Product</a></li>
+                <li class="nav-item"><a class="nav-link" href="order.html">Order</a></li>
+            </ul>
+
+            <div class="d-none d-lg-flex flex-column text-end ms-auto">
+                <span id="greeting" class="fw-semibold"></span>
+                <small id="clock" class="text-muted"></small>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- ===== HERO / BANNER ===== -->
+<section class="banner">
+    <div class="container banner-content">
+        <div class="col-md-6">
+            <h1 class="fw-bold" id="banner-greeting">WELCOME</h1>
+            <p class="fs-5 fw-bold">Shell’sBag</p>
+                Carry your style with confidence.
+            </p>
+            <a href="#See More" class="btn btn-custom mt-3">See More</a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== ABOUT SINGKAT ===== -->
+<section id="See More" class="section-padding about-mini">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+
+                <div class="about-box text-center">
+                    <span class="about-tag">ABOUT US</span>
+
+                    <h2 class="fw-bold mb-3">Shell’sBag</h2>
+
+                    <p class="about-text">
+                        Shell’sBag adalah toko online yang menyediakan berbagai pilihan tas
+                        stylish dan fungsional untuk menunjang aktivitas sehari-hari.
+                        Kami menghadirkan produk berkualitas dengan desain modern yang
+                        mengikuti tren serta pengalaman belanja yang mudah dan terpercaya.
+                    </p>
+
+                    <a href="about.html" class="btn btn-about mt-3">
+                        Explore Our Story
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FEATURED PRODUCTS ===== -->
+<section class="section-padding">
+    <div class="container">
+        <h2 class="fw-bold text-center mb-5">Featured Products</h2>
+
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                    <img src="assets/image/bag3.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Casual Bag</h5>
+                        <p class="fw-bold">Rp 150.000</p>
+                        <a href="order.html" class="btn btn-order btn-sm">Order</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                    <img src="assets/image/bag2.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Sling Bag</h5>
+                        <p class="fw-bold">Rp 120.000</p>
+                        <a href="order.html" class="btn btn-order btn-sm">Order</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                    <img src="assets/image/bag4.jpg" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Backpack</h5>
+                        <p class="fw-bold">Rp 200.000</p>
+                        <a href="order.html" class="btn btn-order btn-sm">Order</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <a href="product.html" class="btn btn-about">See All Products</a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="custom-footer text-center py-3">
+    <p class="mb-0 fw-bold">
+        &copy;CopyRight Amanda Meyshella | 251011700098 | 01SIFP002
+    </p>
+</footer>
+
+<!-- JS Eksternal -->
+<script src="assets/js/script.js"></script>
+<!-- Bootstrap JS -->
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html> 

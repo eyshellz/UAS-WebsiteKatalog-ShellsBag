@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shell’sBag | About</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!-- CSS Eksternal -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        body {
+            color: #545454;
+        }
+
+        .navbar {
+            background: linear-gradient(180deg,#ebabf6, #fdf1ff, #b9fdf1);
+        }
+
+        .brand-text {
+            color: #c536a1;
+        }
+
+       .banner {
+            height: 80vh;
+            background-image: url('assets/image/bg.jpg');
+            background-size: cover;
+            background-position: center 100%;
+        }
+
+        .banner-content {
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .story-image {
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .story-label {
+            display: inline-block;
+            font-size: 12px;
+            letter-spacing: 2px;
+            color: #fc81d7ec;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .story-text {
+            text-align: justify;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .story-highlight {
+            margin-top: 20px;
+            padding-left: 15px;
+            border-left: 4px solid #fc81d7ec;
+            font-style: italic;
+            color: #777;
+        }
+        
+        .info-card {
+            background: #fad2f0;
+            border-radius: 20px;
+            padding: 40px 30px;
+            height: 100%;
+            transition: all 0.4s ease;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+
+        .info-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 16px 35px rgba(0,0,0,0.15);
+        }
+
+        .info-card h3 {
+            margin-bottom: 15px;
+        }
+        
+        .info-card ul {
+            padding-left: 18px;
+        }
+
+        .value-card {
+            padding: 35px 25px;
+            min-height: 280px;
+        }
+
+        .icon-circle {
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(180deg,#fc81d7ec,#f1d0f7);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin: 0 auto;
+            box-shadow: 0 6px 15px rgba(235, 171, 246, 0.4);
+        }
+
+        .contact-card {
+            background: linear-gradient(180deg,#fdf1ff,#fad2f0);
+        }
+    </style>
+</head>
+<body">
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-light sticky-top">
+    <div class="container-fluid">
+
+        <a class="navbar-brand d-flex align-items-center">
+            <img src="assets/image/Logo Shell'sBag1.jpg" width="60" class="img-fluid rounded">
+            <span class="ms-2 fw-bold brand-text">Shell'sBag</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav navbar-center gap-4">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="product.html">Product</a></li>
+                <li class="nav-item"><a class="nav-link" href="order.html">Order</a></li>
+            </ul>
+
+            <div class="d-none d-lg-flex flex-column text-end ms-auto">
+                <span id="greeting" class="fw-semibold"></span>
+                <small id="clock" class="text-muted"></small>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- ===== BANNER ===== -->
+<section class="banner">
+    <div class="container banner-content">
+        <div class="col-md-6">
+            <h1 class="fw-bold">About Shell’sBag</h1>
+            <p class="fs-5">
+                Crafted to fit your lifestyle.
+            </p>
+            <a href="#profil" class="btn btn-custom mt-3">About Us</a>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===== OUR STORY ===== -->
+<section id="profil" class="section-padding bg-light">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <!-- IMAGE -->
+            <div class="col-md-6">
+                <div class="story-image">
+                    <img src="assets/image/bag7.jpg" class="img-fluid w-100">
+                </div>
+            </div>
+
+            <!-- TEXT -->
+            <div class="col-md-6">
+                <span class="story-label">ABOUT US</span>
+                <h3 class="fw-bold mb-3">Our Story</h3>
+
+                <p class="story-text">
+                    Shell’sBag adalah toko online yang menyediakan berbagai pilihan tas
+                    stylish dan fungsional untuk menunjang aktivitas sehari-hari.
+                </p>
+
+                <p class="story-text">
+                    Dengan memanfaatkan teknologi digital, kami berkomitmen menghadirkan
+                    pengalaman belanja yang mudah, aman, dan terpercaya dengan desain
+                    yang modern dan relevan.
+                </p>
+
+                <div class="story-highlight">
+                    ✦ Crafted with care. Designed for your lifestyle.
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===== OUR VALUES ===== -->
+<section class="section-padding bg-light">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Our Values</h2>
+            <p class="text-muted">
+                What drives Shell’sBag every day
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Vision -->
+            <div class="col-md-4">
+                <div class="info-card value-card text-center">
+                    <div class="icon-circle">🌸</div>
+                    <h5 class="fw-bold mt-3">Our Vision</h5>
+                    <p>
+                        Menjadi toko online tas terpercaya dengan produk berkualitas
+                        dan desain yang mengikuti tren.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Mission -->
+            <div class="col-md-4">
+                <div class="info-card value-card text-center">
+                    <div class="icon-circle">🎯</div>
+                    <h5 class="fw-bold mt-3">Our Mission</h5>
+                    <ul class="list-unstyled">
+                        <li>✔ Produk berkualitas</li>
+                        <li>✔ Pelayanan responsif</li>
+                        <li>✔ Belanja aman & nyaman</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Commitment -->
+            <div class="col-md-4">
+                <div class="info-card value-card text-center">
+                    <div class="icon-circle">🤝</div>
+                    <h5 class="fw-bold mt-3">Our Commitment</h5>
+                    <p>
+                        Menjaga kepercayaan pelanggan melalui transparansi,
+                        keamanan, dan pelayanan terbaik.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTACT CARD -->
+        <div class="row justify-content-center mt-5">
+            <div class="col-md-8">
+                <div class="info-card contact-card text-center">
+                    <h4 class="fw-bold mb-3">Let’s Stay Connected</h4>
+                    <p class="mb-4">
+                        Have questions or want to place an order?  
+                        Reach us anytime.
+                    </p>
+
+                    <div class="d-flex justify-content-center gap-4 flex-wrap">
+                        <span>📧 shell'sbag@gmail.com</span>
+                        <span>📱 +62 856-8660-560</span>
+                        <span>📸 @shell'sbag.id</span>
+                    </div>
+
+                    <a href="order.html" class="btn btn-custom mt-4">
+                        Order Now
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="custom-footer text-center py-3">
+    <p class="mb-0 fw-bold">
+        &copy;CopyRight Amanda Meyshella | 251011700098 | 01SIFP002
+    </p>
+</footer>
+
+<!-- JS -->
+<script src="assets/js/script.js"></script>
+<!-- Bootstrap JS -->
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
